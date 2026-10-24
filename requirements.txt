@@ -1,0 +1,12 @@
+fastapi==0.115.*
+uvicorn[standard]==0.32.*
+pydantic-settings==2.*
+python-dotenv==1.*
+requests>=2.32.0
+pipecat-ai[groq,cartesia,sarvam,google,aic,websocket]
+structlog>=24.0.0
+prometheus_client>=0.20.0
+pytest>=8.0.0
+pytz
+aiomysql
+pymysql

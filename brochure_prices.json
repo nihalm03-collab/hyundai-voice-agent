@@ -1,0 +1,1893 @@
+[
+    {
+        "name": "grand-i10-nios",
+        "ebrochureName": "Grandi10nios-brochure-aug-24",
+        "modelType": "Hatchback",
+        "fuel_types": [
+            "CNG",
+            "Petrol"
+        ],
+        "price_data": [
+            {
+                "fuelType": "Petrol",
+                "price": "559700",
+                "variant": "Era",
+                "engine": "Grand i10 NIOS 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "Grand i10 NIOS 1.2 Kappa MT Era  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "632700",
+                "variant": "Magna",
+                "engine": "Grand i10 NIOS 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "Grand i10 NIOS 1.2 Kappa MT Magna  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "655700",
+                "variant": "Corporate",
+                "engine": "Grand i10 NIOS 1.2",
+                "transmission": "MT",
+                "fullDescription": "Grand i10 NIOS 1.2 MT Corporate  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "688200",
+                "variant": "Sportz",
+                "engine": "Grand i10 NIOS 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "Grand i10 NIOS 1.2 Kappa MT Sportz  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "711100",
+                "variant": "Sportz Vibe",
+                "engine": "Grand i10 NIOS 1.2",
+                "transmission": "MT",
+                "fullDescription": "Grand i10 NIOS 1.2 MT Sportz Vibe  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "713200",
+                "variant": "Sportz(O)",
+                "engine": "Grand i10 NIOS 1.2",
+                "transmission": "MT",
+                "fullDescription": "Grand i10 NIOS 1.2 MT Sportz(O)  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "716700",
+                "variant": "Corporate",
+                "engine": "Grand i10 NIOS 1.2",
+                "transmission": "AMT",
+                "fullDescription": "Grand i10 NIOS 1.2 AMT Corporate  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "740200",
+                "variant": "Sportz",
+                "engine": "Grand i10 NIOS 1.2 Kappa",
+                "transmission": "AMT",
+                "fullDescription": "Grand i10 NIOS 1.2 Kappa AMT Sportz  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "752400",
+                "variant": "Asta",
+                "engine": "Grand i10 NIOS 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "Grand i10 NIOS 1.2 Kappa MT Asta  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "763100",
+                "variant": "Sportz Vibe",
+                "engine": "Grand i10 NIOS 1.2",
+                "transmission": "AMT",
+                "fullDescription": "Grand i10 NIOS 1.2 AMT Sportz Vibe  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "767200",
+                "variant": "Sportz(O)",
+                "engine": "Grand i10 NIOS 1.2",
+                "transmission": "AMT",
+                "fullDescription": "Grand i10 NIOS 1.2 AMT Sportz(O)  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "775100",
+                "variant": "Sportz(O) Vibe",
+                "engine": "Grand i10 NIOS 1.2",
+                "transmission": "AMT",
+                "fullDescription": "Grand i10 NIOS 1.2 AMT Sportz(O) Vibe  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "804300",
+                "variant": "Asta",
+                "engine": "Grand i10 NIOS 1.2 Kappa",
+                "transmission": "AMT",
+                "fullDescription": "Grand i10 NIOS 1.2 Kappa AMT Asta  "
+            },
+            {
+                "fuelType": "CNG",
+                "price": "726700",
+                "variant": "Magna CNG",
+                "engine": "Grand i10 NIOS 1.2 Dual",
+                "transmission": "MT",
+                "fullDescription": "Grand i10 NIOS 1.2 Dual MT Magna CNG  "
+            },
+            {
+                "fuelType": "CNG",
+                "price": "776700",
+                "variant": "Sportz CNG",
+                "engine": "Grand i10 NIOS 1.2 Dual",
+                "transmission": "MT",
+                "fullDescription": "Grand i10 NIOS 1.2 Dual MT Sportz CNG  "
+            }
+        ]
+    },
+    {
+        "name": "i20",
+        "ebrochureName": "i20brochure-aug24",
+        "modelType": "Hatchback",
+        "fuel_types": [
+            "Petrol"
+        ],
+        "price_data": [
+            {
+                "fuelType": "Petrol",
+                "price": "599700",
+                "variant": "ERA",
+                "engine": "i20 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "i20 1.2 Kappa MT ERA  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "674600",
+                "variant": "Magna Executive",
+                "engine": "i20 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "i20 1.2 Kappa MT Magna Executive  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "699900",
+                "variant": "Magna",
+                "engine": "i20 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "i20 1.2 Kappa MT Magna  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "780200",
+                "variant": "Sportz",
+                "engine": "i20 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "i20 1.2 Kappa MT Sportz  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "833700",
+                "variant": "Sportz (O)",
+                "engine": "i20 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "i20 1.2 Kappa MT Sportz (O)  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "842700",
+                "variant": "Sportz (O)",
+                "engine": "i20 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "i20 1.2 Kappa MT Sportz (O)  Knight Edition"
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "866200",
+                "variant": "ASTA",
+                "engine": "i20 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "i20 1.2 Kappa MT ASTA  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "881200",
+                "variant": "Sportz",
+                "engine": "i20 1.2 Kappa",
+                "transmission": "IVT",
+                "fullDescription": "i20 1.2 Kappa IVT Sportz  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "919700",
+                "variant": "ASTA (O)",
+                "engine": "i20 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "i20 1.2 Kappa MT ASTA (O)  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "925700",
+                "variant": "Sportz (O)",
+                "engine": "i20 1.2 Kappa",
+                "transmission": "IVT",
+                "fullDescription": "i20 1.2 Kappa IVT Sportz (O)  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "934700",
+                "variant": "ASTA (O) DT",
+                "engine": "i20 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "i20 1.2 Kappa MT ASTA (O) DT  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1038700",
+                "variant": "ASTA (O)",
+                "engine": "i20 1.2 Kappa",
+                "transmission": "IVT",
+                "fullDescription": "i20 1.2 Kappa IVT ASTA (O)  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1048200",
+                "variant": "ASTA (O)",
+                "engine": "i20 1.2 Kappa",
+                "transmission": "IVT",
+                "fullDescription": "i20 1.2 Kappa IVT ASTA (O)  Knight Edition"
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1053700",
+                "variant": "ASTA DT",
+                "engine": "i20 1.2 Kappa",
+                "transmission": "IVT",
+                "fullDescription": "i20 1.2 Kappa IVT ASTA DT  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1063200",
+                "variant": "ASTA (O) DT",
+                "engine": "i20 1.2 Kappa",
+                "transmission": "IVT",
+                "fullDescription": "i20 1.2 Kappa IVT ASTA (O) DT  Knight Edition"
+            }
+        ]
+    },
+    {
+        "name": "i20-n-line",
+        "ebrochureName": "i20-n-line",
+        "modelType": "Hatchback",
+        "fuel_types": [
+            "Petrol"
+        ],
+        "price_data": [
+            {
+                "fuelType": "Petrol",
+                "price": "927200",
+                "variant": "N 6",
+                "engine": "i20 N Line 1.0 Turbo",
+                "transmission": "MT",
+                "fullDescription": "i20 N Line 1.0 Turbo MT N 6  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1058200",
+                "variant": "N 8",
+                "engine": "i20 N Line 1.0 Turbo",
+                "transmission": "MT",
+                "fullDescription": "i20 N Line 1.0 Turbo MT N 8  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1073200",
+                "variant": "N 8 DT",
+                "engine": "i20 N Line 1.0 Turbo",
+                "transmission": "MT",
+                "fullDescription": "i20 N Line 1.0 Turbo MT N 8 DT  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1158700",
+                "variant": "N 8",
+                "engine": "i20 N Line 1.0 Turbo",
+                "transmission": "DCT",
+                "fullDescription": "i20 N Line 1.0 Turbo DCT N 8  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1173700",
+                "variant": "N 8 DT",
+                "engine": "i20 N Line 1.0 Turbo",
+                "transmission": "DCT",
+                "fullDescription": "i20 N Line 1.0 Turbo DCT N 8 DT  "
+            }
+        ]
+    },
+    {
+        "name": "aura",
+        "ebrochureName": "newaura",
+        "modelType": "Sedan",
+        "fuel_types": [
+            "CNG",
+            "Petrol"
+        ],
+        "price_data": [
+            {
+                "fuelType": "Petrol",
+                "price": "599990",
+                "variant": " E ",
+                "engine": "AURA 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "AURA 1.2 Kappa MT  E   "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "691200",
+                "variant": " S ",
+                "engine": "AURA 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "AURA 1.2 Kappa MT  S   "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "769700",
+                "variant": "SX ",
+                "engine": "AURA 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "AURA 1.2 Kappa MT SX   "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "815700",
+                "variant": "SX(O)",
+                "engine": "AURA 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "AURA 1.2 Kappa MT SX(O)  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "834700",
+                "variant": "SX+",
+                "engine": "AURA 1.2 Kappa",
+                "transmission": "AMT",
+                "fullDescription": "AURA 1.2 Kappa AMT SX+  "
+            },
+            {
+                "fuelType": "CNG",
+                "price": "781700",
+                "variant": "S CNG",
+                "engine": "AURA 1.2",
+                "transmission": "MT",
+                "fullDescription": "AURA 1.2 MT S CNG  "
+            },
+            {
+                "fuelType": "CNG",
+                "price": "790700",
+                "variant": "Corporate CNG",
+                "engine": "AURA 1.2",
+                "transmission": "MT",
+                "fullDescription": "AURA 1.2 MT Corporate CNG  "
+            },
+            {
+                "fuelType": "CNG",
+                "price": "859700",
+                "variant": "SX CNG",
+                "engine": "AURA 1.2",
+                "transmission": "MT",
+                "fullDescription": "AURA 1.2 MT SX CNG  "
+            }
+        ]
+    },
+    {
+        "name": "verna",
+        "ebrochureName": "verna",
+        "modelType": "Sedan",
+        "fuel_types": [
+            "Petrol"
+        ],
+        "price_data": [
+            {
+                "fuelType": "Petrol",
+                "price": "1099200",
+                "variant": "HX 2",
+                "engine": "VERNA 1.5 MPi",
+                "transmission": "MT",
+                "fullDescription": "VERNA 1.5 MPi MT HX 2  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1226200",
+                "variant": "HX 4",
+                "engine": "VERNA 1.5 MPi",
+                "transmission": "MT",
+                "fullDescription": "VERNA 1.5 MPi MT HX 4  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1320200",
+                "variant": "HX 6",
+                "engine": "VERNA 1.5 MPi",
+                "transmission": "MT",
+                "fullDescription": "VERNA 1.5 MPi MT HX 6  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1335200",
+                "variant": "HX 6 DT",
+                "engine": "VERNA 1.5 MPi",
+                "transmission": "MT",
+                "fullDescription": "VERNA 1.5 MPi MT HX 6 DT  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1382200",
+                "variant": "HX 6+",
+                "engine": "VERNA 1.5 MPi",
+                "transmission": "MT",
+                "fullDescription": "VERNA 1.5 MPi MT HX 6+  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1397200",
+                "variant": "HX 6+ DT",
+                "engine": "VERNA 1.5 MPi",
+                "transmission": "MT",
+                "fullDescription": "VERNA 1.5 MPi MT HX 6+ DT  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1441200",
+                "variant": "HX 6",
+                "engine": "VERNA 1.5 MPi",
+                "transmission": "IVT",
+                "fullDescription": "VERNA 1.5 MPi IVT HX 6  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1456200",
+                "variant": "HX 6 DT",
+                "engine": "VERNA 1.5 MPi",
+                "transmission": "IVT",
+                "fullDescription": "VERNA 1.5 MPi IVT HX 6 DT  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1489200",
+                "variant": "HX 8",
+                "engine": "VERNA 1.5 MPi",
+                "transmission": "MT",
+                "fullDescription": "VERNA 1.5 MPi MT HX 8  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1499900",
+                "variant": "HX 6+",
+                "engine": "VERNA 1.5 MPi",
+                "transmission": "IVT",
+                "fullDescription": "VERNA 1.5 MPi IVT HX 6+  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1504200",
+                "variant": "HX 8 DT",
+                "engine": "VERNA 1.5 MPi",
+                "transmission": "MT",
+                "fullDescription": "VERNA 1.5 MPi MT HX 8 DT  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1518200",
+                "variant": "HX 6+ DT",
+                "engine": "VERNA 1.5 MPi",
+                "transmission": "IVT",
+                "fullDescription": "VERNA 1.5 MPi IVT HX 6+ DT  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1610200",
+                "variant": "HX 8",
+                "engine": "VERNA 1.5 MPi",
+                "transmission": "IVT",
+                "fullDescription": "VERNA 1.5 MPi IVT HX 8  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1625200",
+                "variant": "HX 8 DT",
+                "engine": "VERNA 1.5 MPi",
+                "transmission": "IVT",
+                "fullDescription": "VERNA 1.5 MPi IVT HX 8 DT  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1629200",
+                "variant": "HX 8",
+                "engine": "VERNA 1.5 Turbo GDi",
+                "transmission": "MT",
+                "fullDescription": "VERNA 1.5 Turbo GDi MT HX 8  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1644200",
+                "variant": "HX 8 DT",
+                "engine": "VERNA 1.5 Turbo GDi",
+                "transmission": "MT",
+                "fullDescription": "VERNA 1.5 Turbo GDi MT HX 8 DT  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1716200",
+                "variant": "HX 10",
+                "engine": "VERNA 1.5 MPi",
+                "transmission": "IVT",
+                "fullDescription": "VERNA 1.5 MPi IVT HX 10  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1731200",
+                "variant": "HX 10 DT",
+                "engine": "VERNA 1.5 MPi",
+                "transmission": "IVT",
+                "fullDescription": "VERNA 1.5 MPi IVT HX 10 DT  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1763200",
+                "variant": "HX 8",
+                "engine": "VERNA 1.5 Turbo GDi",
+                "transmission": "DCT",
+                "fullDescription": "VERNA 1.5 Turbo GDi DCT HX 8  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1778200",
+                "variant": "HX 8 DT",
+                "engine": "VERNA 1.5 Turbo GDi",
+                "transmission": "DCT",
+                "fullDescription": "VERNA 1.5 Turbo GDi DCT HX 8 DT  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1826200",
+                "variant": "HX 10",
+                "engine": "VERNA 1.5 Turbo GDi",
+                "transmission": "DCT",
+                "fullDescription": "VERNA 1.5 Turbo GDi DCT HX 10  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1841200",
+                "variant": "HX 10 DT",
+                "engine": "VERNA 1.5 Turbo GDi",
+                "transmission": "DCT",
+                "fullDescription": "VERNA 1.5 Turbo GDi DCT HX 10 DT  "
+            }
+        ]
+    },
+    {
+        "name": "creta",
+        "ebrochureName": "creta-brochureknight",
+        "modelType": "SUV",
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ],
+        "price_data": [
+            {
+                "fuelType": "Petrol",
+                "price": "1090700",
+                "variant": "  E",
+                "engine": "Creta 1.5 MPi",
+                "transmission": "MT",
+                "fullDescription": "Creta 1.5 MPi MT   E  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1206700",
+                "variant": " EX",
+                "engine": "Creta 1.5 MPi",
+                "transmission": "MT",
+                "fullDescription": "Creta 1.5 MPi MT  EX  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1314200",
+                "variant": "EX(O)",
+                "engine": "Creta 1.5 MPi",
+                "transmission": "MT",
+                "fullDescription": "Creta 1.5 MPi MT EX(O)  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1420700",
+                "variant": "S(O)",
+                "engine": "Creta 1.5 MPi",
+                "transmission": "MT",
+                "fullDescription": "Creta 1.5 MPi MT S(O)  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1439200",
+                "variant": "S(O)",
+                "engine": "Creta 1.5 MPi",
+                "transmission": "MT",
+                "fullDescription": "Creta 1.5 MPi MT S(O)  Knight Edition"
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1449700",
+                "variant": "EX(O)",
+                "engine": "Creta 1.5 MPi",
+                "transmission": "IVT",
+                "fullDescription": "Creta 1.5 MPi IVT EX(O)  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1499900",
+                "variant": " SX",
+                "engine": "Creta 1.5 MPi",
+                "transmission": "MT",
+                "fullDescription": "Creta 1.5 MPi MT  SX  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1519400",
+                "variant": "SX DT",
+                "engine": "Creta 1.5 MPi",
+                "transmission": "MT",
+                "fullDescription": "Creta 1.5 MPi MT SX DT  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1565700",
+                "variant": "S(O)",
+                "engine": "Creta 1.5 MPi",
+                "transmission": "IVT",
+                "fullDescription": "Creta 1.5 MPi IVT S(O)  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1634200",
+                "variant": "SX Premium",
+                "engine": "Creta 1.5 MPi",
+                "transmission": "MT",
+                "fullDescription": "Creta 1.5 MPi MT SX Premium  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1649200",
+                "variant": "SX Premium DT",
+                "engine": "Creta 1.5 MPi",
+                "transmission": "MT",
+                "fullDescription": "Creta 1.5 MPi MT SX Premium DT  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1727800",
+                "variant": "King",
+                "engine": "Creta 1.5 MPi",
+                "transmission": "MT",
+                "fullDescription": "Creta 1.5 MPi MT King  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1742800",
+                "variant": "King DT",
+                "engine": "Creta 1.5 MPi",
+                "transmission": "MT",
+                "fullDescription": "Creta 1.5 MPi MT King DT  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1778700",
+                "variant": "SX Premium",
+                "engine": "Creta 1.5 MPi",
+                "transmission": "IVT",
+                "fullDescription": "Creta 1.5 MPi IVT SX Premium  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1793700",
+                "variant": "SX Premium DT",
+                "engine": "Creta 1.5 MPi",
+                "transmission": "IVT",
+                "fullDescription": "Creta 1.5 MPi IVT SX Premium DT  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1868800",
+                "variant": "King",
+                "engine": "Creta 1.5 MPi",
+                "transmission": "IVT",
+                "fullDescription": "Creta 1.5 MPi IVT King  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1883300",
+                "variant": "King",
+                "engine": "Creta 1.5 MPi",
+                "transmission": "IVT",
+                "fullDescription": "Creta 1.5 MPi IVT King  Knight Edition"
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1883800",
+                "variant": "King DT",
+                "engine": "Creta 1.5 MPi",
+                "transmission": "IVT",
+                "fullDescription": "Creta 1.5 MPi IVT King DT  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1991300",
+                "variant": "King",
+                "engine": "Creta 1.5 Turbo",
+                "transmission": "DCT",
+                "fullDescription": "Creta 1.5 Turbo DCT King  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "2006300",
+                "variant": "King DT",
+                "engine": "Creta 1.5 Turbo",
+                "transmission": "DCT",
+                "fullDescription": "Creta 1.5 Turbo DCT King DT  "
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "1252800",
+                "variant": "DSL E",
+                "engine": "Creta 1.5 CRDi",
+                "transmission": "MT",
+                "fullDescription": "Creta 1.5 CRDi MT DSL E  "
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "1365700",
+                "variant": "DSL EX",
+                "engine": "Creta 1.5 CRDi",
+                "transmission": "MT",
+                "fullDescription": "Creta 1.5 CRDi MT DSL EX  "
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "1473200",
+                "variant": "DSL EX(O)",
+                "engine": "Creta 1.5 CRDi",
+                "transmission": "MT",
+                "fullDescription": "Creta 1.5 CRDi MT DSL EX(O)  "
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "1584700",
+                "variant": "DSL S(O)",
+                "engine": "Creta 1.5 CRDi",
+                "transmission": "MT",
+                "fullDescription": "Creta 1.5 CRDi MT DSL S(O)  "
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "1603200",
+                "variant": "DSL S(O)",
+                "engine": "Creta 1.5 CRDi",
+                "transmission": "MT",
+                "fullDescription": "Creta 1.5 CRDi MT DSL S(O)  Knight Edition"
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "1608200",
+                "variant": "DSL EX(O)",
+                "engine": "Creta 1.5 CRDi",
+                "transmission": "AT",
+                "fullDescription": "Creta 1.5 CRDi AT DSL EX(O)  "
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "1729700",
+                "variant": "DSL S(O)",
+                "engine": "Creta 1.5 CRDi",
+                "transmission": "AT",
+                "fullDescription": "Creta 1.5 CRDi AT DSL S(O)  "
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "1792700",
+                "variant": "DSL SX Premium",
+                "engine": "Creta 1.5 CRDi",
+                "transmission": "MT",
+                "fullDescription": "Creta 1.5 CRDi MT DSL SX Premium  "
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "1807700",
+                "variant": "DSL SX Premium DT",
+                "engine": "Creta 1.5 CRDi",
+                "transmission": "MT",
+                "fullDescription": "Creta 1.5 CRDi MT DSL SX Premium DT  "
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "1885800",
+                "variant": "DSL King",
+                "engine": "Creta 1.5 CRDi",
+                "transmission": "MT",
+                "fullDescription": "Creta 1.5 CRDi MT DSL King  "
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "1900800",
+                "variant": "DSL King DT",
+                "engine": "Creta 1.5 CRDi",
+                "transmission": "MT",
+                "fullDescription": "Creta 1.5 CRDi MT DSL King DT  "
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "1977800",
+                "variant": "DSL King",
+                "engine": "Creta 1.5 CRDi",
+                "transmission": "AT",
+                "fullDescription": "Creta 1.5 CRDi AT DSL King  "
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "1992800",
+                "variant": "DSL King DT",
+                "engine": "Creta 1.5 CRDi",
+                "transmission": "AT",
+                "fullDescription": "Creta 1.5 CRDi AT DSL King DT  "
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "2011300",
+                "variant": "DSL King",
+                "engine": "Creta 1.5 CRDi",
+                "transmission": "AT",
+                "fullDescription": "Creta 1.5 CRDi AT DSL King  Knight Edition"
+            }
+        ]
+    },
+    {
+        "name": "alcazar",
+        "ebrochureName": "AlcazarBrochure09",
+        "modelType": "SUV",
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ],
+        "price_data": [
+            {
+                "fuelType": "Petrol",
+                "price": "1450700",
+                "variant": "Executive 7S",
+                "engine": "Alcazar 1.5T",
+                "transmission": "MT",
+                "fullDescription": "Alcazar 1.5T MT Executive 7S  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1676300",
+                "variant": "Prestige 7S",
+                "engine": "Alcazar 1.5T",
+                "transmission": "MT",
+                "fullDescription": "Alcazar 1.5T MT Prestige 7S  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1803300",
+                "variant": "Prestige 7S",
+                "engine": "Alcazar 1.5T",
+                "transmission": "DCT",
+                "fullDescription": "Alcazar 1.5T DCT Prestige 7S  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1896300",
+                "variant": "Platinum 7S",
+                "engine": "Alcazar 1.5T",
+                "transmission": "MT",
+                "fullDescription": "Alcazar 1.5T MT Platinum 7S  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "2090800",
+                "variant": "Signature 7S",
+                "engine": "Alcazar 1.5T",
+                "transmission": "DCT",
+                "fullDescription": "Alcazar 1.5T DCT Signature 7S  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "2104800",
+                "variant": "Signature 7S",
+                "engine": "Alcazar 1.5T",
+                "transmission": "DCT",
+                "fullDescription": "Alcazar 1.5T DCT Signature 7S  Knight Edition"
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "2105800",
+                "variant": "Signature 7S DT",
+                "engine": "Alcazar 1.5T",
+                "transmission": "DCT",
+                "fullDescription": "Alcazar 1.5T DCT Signature 7S DT  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "2109800",
+                "variant": "Signature 6S",
+                "engine": "Alcazar 1.5T",
+                "transmission": "DCT",
+                "fullDescription": "Alcazar 1.5T DCT Signature 6S  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "2124800",
+                "variant": "Signature 6S DT",
+                "engine": "Alcazar 1.5T",
+                "transmission": "DCT",
+                "fullDescription": "Alcazar 1.5T DCT Signature 6S DT  "
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "1549800",
+                "variant": "DSL Executive 7S",
+                "engine": "Alcazar 1.5",
+                "transmission": "MT",
+                "fullDescription": "Alcazar 1.5 MT DSL Executive 7S  "
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "1739300",
+                "variant": "DSL Corporate 7S",
+                "engine": "Alcazar 1.5",
+                "transmission": "MT",
+                "fullDescription": "Alcazar 1.5 MT DSL Corporate 7S  "
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "1876300",
+                "variant": "DSL Corporate 7S",
+                "engine": "Alcazar 1.5",
+                "transmission": "AT",
+                "fullDescription": "Alcazar 1.5 AT DSL Corporate 7S  "
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "1896300",
+                "variant": "DSL Platinum 7S",
+                "engine": "Alcazar 1.5",
+                "transmission": "MT",
+                "fullDescription": "Alcazar 1.5 MT DSL Platinum 7S  "
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "2090800",
+                "variant": "DSL Signature 7S",
+                "engine": "Alcazar 1.5",
+                "transmission": "AT",
+                "fullDescription": "Alcazar 1.5 AT DSL Signature 7S  "
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "2104800",
+                "variant": "DSL Signature 7S",
+                "engine": "Alcazar 1.5",
+                "transmission": "AT",
+                "fullDescription": "Alcazar 1.5 AT DSL Signature 7S  Knight Edition"
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "2105800",
+                "variant": "DSL Signature 7S DT",
+                "engine": "Alcazar 1.5",
+                "transmission": "AT",
+                "fullDescription": "Alcazar 1.5 AT DSL Signature 7S DT  "
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "2109800",
+                "variant": "DSL Signature 6S",
+                "engine": "Alcazar 1.5",
+                "transmission": "AT",
+                "fullDescription": "Alcazar 1.5 AT DSL Signature 6S  "
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "2124800",
+                "variant": "DSL Signature 6S DT",
+                "engine": "Alcazar 1.5",
+                "transmission": "AT",
+                "fullDescription": "Alcazar 1.5 AT DSL Signature 6S DT  "
+            }
+        ]
+    },
+    {
+        "name": "exter",
+        "ebrochureName": "exter",
+        "modelType": "SUV",
+        "fuel_types": [
+            "Dual CNG",
+            "Petrol"
+        ],
+        "price_data": [
+            {
+                "fuelType": "Petrol",
+                "price": "580600",
+                "variant": "HX 2",
+                "engine": "EXTER 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "EXTER 1.2 Kappa MT HX 2  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "629600",
+                "variant": "HX 3",
+                "engine": "EXTER 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "EXTER 1.2 Kappa MT HX 3  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "694600",
+                "variant": "HX 3",
+                "engine": "EXTER 1.2 Kappa",
+                "transmission": "AMT",
+                "fullDescription": "EXTER 1.2 Kappa AMT HX 3  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "727600",
+                "variant": "HX 4",
+                "engine": "EXTER 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "EXTER 1.2 Kappa MT HX 4  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "798600",
+                "variant": "HX 6",
+                "engine": "EXTER 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "EXTER 1.2 Kappa MT HX 6  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "809600",
+                "variant": "HX 4+",
+                "engine": "EXTER 1.2 Kappa",
+                "transmission": "AMT",
+                "fullDescription": "EXTER 1.2 Kappa AMT HX 4+  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "813600",
+                "variant": "HX 6 DT",
+                "engine": "EXTER 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "EXTER 1.2 Kappa MT HX 6 DT  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "839600",
+                "variant": "HX 8",
+                "engine": "EXTER 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "EXTER 1.2 Kappa MT HX 8  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "858600",
+                "variant": "HX 6",
+                "engine": "EXTER 1.2 Kappa",
+                "transmission": "AMT",
+                "fullDescription": "EXTER 1.2 Kappa AMT HX 6  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "873600",
+                "variant": "HX 6 DT",
+                "engine": "EXTER 1.2 Kappa",
+                "transmission": "AMT",
+                "fullDescription": "EXTER 1.2 Kappa AMT HX 6 DT  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "911600",
+                "variant": "HX 8",
+                "engine": "EXTER 1.2 Kappa",
+                "transmission": "AMT",
+                "fullDescription": "EXTER 1.2 Kappa AMT HX 8  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "945600",
+                "variant": "HX 10",
+                "engine": "EXTER 1.2 Kappa",
+                "transmission": "AMT",
+                "fullDescription": "EXTER 1.2 Kappa AMT HX 10  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "960600",
+                "variant": "HX 10 DT",
+                "engine": "EXTER 1.2 Kappa",
+                "transmission": "AMT",
+                "fullDescription": "EXTER 1.2 Kappa AMT HX 10 DT  "
+            },
+            {
+                "fuelType": "Dual CNG",
+                "price": "699900",
+                "variant": "HX 2",
+                "engine": "EXTER 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "EXTER 1.2 Kappa MT HX 2  "
+            },
+            {
+                "fuelType": "Dual CNG",
+                "price": "744600",
+                "variant": "HX 3",
+                "engine": "EXTER 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "EXTER 1.2 Kappa MT HX 3  "
+            },
+            {
+                "fuelType": "Dual CNG",
+                "price": "827600",
+                "variant": "HX 4",
+                "engine": "EXTER 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "EXTER 1.2 Kappa MT HX 4  "
+            },
+            {
+                "fuelType": "Dual CNG",
+                "price": "894600",
+                "variant": "HX 6",
+                "engine": "EXTER 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "EXTER 1.2 Kappa MT HX 6  "
+            },
+            {
+                "fuelType": "Dual CNG",
+                "price": "909600",
+                "variant": "HX 6 DT",
+                "engine": "EXTER 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "EXTER 1.2 Kappa MT HX 6 DT  "
+            },
+            {
+                "fuelType": "Dual CNG",
+                "price": "941600",
+                "variant": "HX 8",
+                "engine": "EXTER 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "EXTER 1.2 Kappa MT HX 8  "
+            }
+        ]
+    },
+    {
+        "name": "tucson",
+        "ebrochureName": "tucsonmaybrochure",
+        "modelType": "SUV",
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ],
+        "price_data": [
+            {
+                "fuelType": "Petrol",
+                "price": "2731661",
+                "variant": "Platinum",
+                "engine": "Tucson 2.0",
+                "transmission": "AT",
+                "fullDescription": "Tucson 2.0 AT Platinum  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "2965273",
+                "variant": "Signature",
+                "engine": "Tucson 2.0",
+                "transmission": "AT",
+                "fullDescription": "Tucson 2.0 AT Signature  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "2979273",
+                "variant": "Signature DT",
+                "engine": "Tucson 2.0",
+                "transmission": "AT",
+                "fullDescription": "Tucson 2.0 AT Signature DT  "
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "2953793",
+                "variant": "Platinum",
+                "engine": "Tucson 2.0",
+                "transmission": "AT",
+                "fullDescription": "Tucson 2.0 AT Platinum  "
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "3206258",
+                "variant": "Signature",
+                "engine": "Tucson 2.0",
+                "transmission": "AT",
+                "fullDescription": "Tucson 2.0 AT Signature  "
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "3220258",
+                "variant": "Signature DT",
+                "engine": "Tucson 2.0",
+                "transmission": "AT",
+                "fullDescription": "Tucson 2.0 AT Signature DT  "
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "3349897",
+                "variant": "Signature",
+                "engine": "Tucson 2.0",
+                "transmission": "AT 4WD",
+                "fullDescription": "Tucson 2.0 AT 4WD Signature  "
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "3363897",
+                "variant": "Signature DT",
+                "engine": "Tucson 2.0",
+                "transmission": "AT 4WD",
+                "fullDescription": "Tucson 2.0 AT 4WD Signature DT  "
+            }
+        ]
+    },
+    {
+        "name": "creta-n-line",
+        "ebrochureName": "cretanline_brochure",
+        "modelType": "SUV",
+        "fuel_types": [
+            "Petrol"
+        ],
+        "price_data": [
+            {
+                "fuelType": "Petrol",
+                "price": "1903300",
+                "variant": "N10",
+                "engine": "Creta N Line 1.5 Turbo",
+                "transmission": "MT",
+                "fullDescription": "Creta N Line 1.5 Turbo MT N10  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1918300",
+                "variant": "N10 DT",
+                "engine": "Creta N Line 1.5 Turbo",
+                "transmission": "MT",
+                "fullDescription": "Creta N Line 1.5 Turbo MT N10 DT  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1994990",
+                "variant": "N10",
+                "engine": "Creta N Line 1.5 Turbo",
+                "transmission": "DCT",
+                "fullDescription": "Creta N Line 1.5 Turbo DCT N10  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "2009990",
+                "variant": "N10 DT",
+                "engine": "Creta N Line 1.5 Turbo",
+                "transmission": "DCT",
+                "fullDescription": "Creta N Line 1.5 Turbo DCT N10 DT  "
+            }
+        ]
+    },
+    {
+        "name": "ioniq5",
+        "ebrochureName": "ioniq-5",
+        "modelType": "Electric",
+        "fuel_types": [
+            "Electric"
+        ],
+        "price_data": []
+    },
+    {
+        "name": "creta-electric",
+        "ebrochureName": "creta-ev",
+        "modelType": "Electric",
+        "fuel_types": [
+            "Electric"
+        ],
+        "price_data": [
+            {
+                "fuelType": "Electric",
+                "price": "1802800",
+                "variant": "Executive",
+                "engine": "Creta",
+                "transmission": "42 kWh",
+                "fullDescription": "Creta 42 kWh Executive  "
+            },
+            {
+                "fuelType": "Electric",
+                "price": "1899900",
+                "variant": "Executive Tech",
+                "engine": "Creta",
+                "transmission": "42 kWh",
+                "fullDescription": "Creta 42 kWh Executive Tech  "
+            },
+            {
+                "fuelType": "Electric",
+                "price": "1999900",
+                "variant": "Executive (O) LR",
+                "engine": "Creta",
+                "transmission": "51.4 kWh",
+                "fullDescription": "Creta 51.4 kWh Executive (O) LR  "
+            },
+            {
+                "fuelType": "Electric",
+                "price": "1999900",
+                "variant": "Premium ",
+                "engine": "Creta",
+                "transmission": "42 kWh",
+                "fullDescription": "Creta 42 kWh Premium   "
+            },
+            {
+                "fuelType": "Electric",
+                "price": "2015500",
+                "variant": "Premium Dual Tone",
+                "engine": "Creta",
+                "transmission": "42 kWh",
+                "fullDescription": "Creta 42 kWh Premium Dual Tone  "
+            },
+            {
+                "fuelType": "Electric",
+                "price": "2073500",
+                "variant": "Premium [HC]",
+                "engine": "Creta",
+                "transmission": "42 kWh",
+                "fullDescription": "Creta 42 kWh Premium [HC]  "
+            },
+            {
+                "fuelType": "Electric",
+                "price": "2088500",
+                "variant": "Premium (HC) Dual Tone",
+                "engine": "Creta",
+                "transmission": "42 kWh",
+                "fullDescription": "Creta 42 kWh Premium (HC) Dual Tone  "
+            },
+            {
+                "fuelType": "Electric",
+                "price": "2130500",
+                "variant": "Excellence",
+                "engine": "Creta",
+                "transmission": "42 kWh",
+                "fullDescription": "Creta 42 kWh Excellence  "
+            },
+            {
+                "fuelType": "Electric",
+                "price": "2145400",
+                "variant": "Excellence",
+                "engine": "Creta",
+                "transmission": "42 kWh",
+                "fullDescription": "Creta 42 kWh Excellence  Knight Edition"
+            },
+            {
+                "fuelType": "Electric",
+                "price": "2145500",
+                "variant": "Excellence Dual Tone",
+                "engine": "Creta",
+                "transmission": "42 kWh",
+                "fullDescription": "Creta 42 kWh Excellence Dual Tone  "
+            },
+            {
+                "fuelType": "Electric",
+                "price": "2153700",
+                "variant": "Smart (O) LR ",
+                "engine": "Creta",
+                "transmission": "51.4 kWh",
+                "fullDescription": "Creta 51.4 kWh Smart (O) LR   "
+            },
+            {
+                "fuelType": "Electric",
+                "price": "2160400",
+                "variant": "Excellence Dual Tone",
+                "engine": "Creta",
+                "transmission": "42 kWh",
+                "fullDescription": "Creta 42 kWh Excellence Dual Tone  Knight Edition"
+            },
+            {
+                "fuelType": "Electric",
+                "price": "2203500",
+                "variant": "Excellence (HC)",
+                "engine": "Creta",
+                "transmission": "42 kWh",
+                "fullDescription": "Creta 42 kWh Excellence (HC)  "
+            },
+            {
+                "fuelType": "Electric",
+                "price": "2218400",
+                "variant": "Excellence (HC)",
+                "engine": "Creta",
+                "transmission": "42 kWh",
+                "fullDescription": "Creta 42 kWh Excellence (HC)  Knight Edition"
+            },
+            {
+                "fuelType": "Electric",
+                "price": "2218500",
+                "variant": "Excellence (HC) Dual Tone",
+                "engine": "Creta",
+                "transmission": "42 kWh",
+                "fullDescription": "Creta 42 kWh Excellence (HC) Dual Tone  "
+            },
+            {
+                "fuelType": "Electric",
+                "price": "2226700",
+                "variant": "Smart (O) LR [HC]",
+                "engine": "Creta",
+                "transmission": "51.4 kWh",
+                "fullDescription": "Creta 51.4 kWh Smart (O) LR [HC]  "
+            },
+            {
+                "fuelType": "Electric",
+                "price": "2233400",
+                "variant": "Excellence (HC) Dual Tone",
+                "engine": "Creta",
+                "transmission": "42 kWh",
+                "fullDescription": "Creta 42 kWh Excellence (HC) Dual Tone  Knight Edition"
+            },
+            {
+                "fuelType": "Electric",
+                "price": "2367200",
+                "variant": "Excellence LR ",
+                "engine": "Creta",
+                "transmission": "51.4 kWh",
+                "fullDescription": "Creta 51.4 kWh Excellence LR   "
+            },
+            {
+                "fuelType": "Electric",
+                "price": "2382100",
+                "variant": "Excellence LR",
+                "engine": "Creta",
+                "transmission": "51.4 kWh",
+                "fullDescription": "Creta 51.4 kWh Excellence LR  Knight Edition"
+            },
+            {
+                "fuelType": "Electric",
+                "price": "2382200",
+                "variant": "Excellence LR Dual Tone",
+                "engine": "Creta",
+                "transmission": "51.4 kWh",
+                "fullDescription": "Creta 51.4 kWh Excellence LR Dual Tone  "
+            },
+            {
+                "fuelType": "Electric",
+                "price": "2397100",
+                "variant": "Excellence LR Dual Tone",
+                "engine": "Creta",
+                "transmission": "51.4 kWh",
+                "fullDescription": "Creta 51.4 kWh Excellence LR Dual Tone  Knight Edition"
+            },
+            {
+                "fuelType": "Electric",
+                "price": "2440200",
+                "variant": "Excellence LR [HC]",
+                "engine": "Creta",
+                "transmission": "51.4 kWh",
+                "fullDescription": "Creta 51.4 kWh Excellence LR [HC]  "
+            },
+            {
+                "fuelType": "Electric",
+                "price": "2455100",
+                "variant": "Excellence LR (HC)",
+                "engine": "Creta",
+                "transmission": "51.4 kWh",
+                "fullDescription": "Creta 51.4 kWh Excellence LR (HC)  Knight Edition"
+            },
+            {
+                "fuelType": "Electric",
+                "price": "2455200",
+                "variant": "Excellence LR (HC) Dual Tone",
+                "engine": "Creta",
+                "transmission": "51.4 kWh",
+                "fullDescription": "Creta 51.4 kWh Excellence LR (HC) Dual Tone  "
+            },
+            {
+                "fuelType": "Electric",
+                "price": "2470100",
+                "variant": "Excellence LR (HC) Dual Tone",
+                "engine": "Creta",
+                "transmission": "51.4 kWh",
+                "fullDescription": "Creta 51.4 kWh Excellence LR (HC) Dual Tone  Knight Edition"
+            }
+        ]
+    },
+    {
+        "name": "venue",
+        "ebrochureName": "VenuedigitalBrochure",
+        "modelType": "SUV",
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ],
+        "price_data": [
+            {
+                "fuelType": "Petrol",
+                "price": "799900",
+                "variant": "HX2",
+                "engine": "VENUE 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "VENUE 1.2 Kappa MT HX2  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "890600",
+                "variant": "HX2",
+                "engine": "VENUE 1.0 Turbo",
+                "transmission": "MT",
+                "fullDescription": "VENUE 1.0 Turbo MT HX2  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "899900",
+                "variant": "HX4",
+                "engine": "VENUE 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "VENUE 1.2 Kappa MT HX4  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "955600",
+                "variant": "HX5",
+                "engine": "VENUE 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "VENUE 1.2 Kappa MT HX5  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "970500",
+                "variant": "HX5",
+                "engine": "VENUE 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "VENUE 1.2 Kappa MT HX5  Knight"
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "990100",
+                "variant": "HX5",
+                "engine": "VENUE 1.0 Turbo",
+                "transmission": "MT",
+                "fullDescription": "VENUE 1.0 Turbo MT HX5  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "999900",
+                "variant": "HX 5+",
+                "engine": "VENUE 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "VENUE 1.2 Kappa MT HX 5+  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1017900",
+                "variant": "HX 5+ DT",
+                "engine": "VENUE 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "VENUE 1.2 Kappa MT HX 5+ DT  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1089000",
+                "variant": "HX6T",
+                "engine": "VENUE 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "VENUE 1.2 Kappa MT HX6T  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1091600",
+                "variant": "HX5",
+                "engine": "VENUE 1.0 Turbo",
+                "transmission": "DCT",
+                "fullDescription": "VENUE 1.0 Turbo DCT HX5  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1103900",
+                "variant": "HX6T",
+                "engine": "VENUE 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "VENUE 1.2 Kappa MT HX6T  Knight"
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1107000",
+                "variant": "HX6T DT",
+                "engine": "VENUE 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "VENUE 1.2 Kappa MT HX6T DT  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1121900",
+                "variant": "HX6T DT",
+                "engine": "VENUE 1.2 Kappa",
+                "transmission": "MT",
+                "fullDescription": "VENUE 1.2 Kappa MT HX6T DT  Knight"
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1191400",
+                "variant": "HX8",
+                "engine": "VENUE 1.0 Turbo",
+                "transmission": "MT",
+                "fullDescription": "VENUE 1.0 Turbo MT HX8  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1209400",
+                "variant": "HX8 DT",
+                "engine": "VENUE 1.0 Turbo",
+                "transmission": "MT",
+                "fullDescription": "VENUE 1.0 Turbo MT HX8 DT  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1217500",
+                "variant": "HX6",
+                "engine": "VENUE 1.0 Turbo",
+                "transmission": "DCT",
+                "fullDescription": "VENUE 1.0 Turbo DCT HX6  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1235500",
+                "variant": "HX6 DT",
+                "engine": "VENUE 1.0 Turbo",
+                "transmission": "DCT",
+                "fullDescription": "VENUE 1.0 Turbo DCT HX6 DT  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1299900",
+                "variant": "HX8",
+                "engine": "VENUE 1.0 Turbo",
+                "transmission": "DCT",
+                "fullDescription": "VENUE 1.0 Turbo DCT HX8  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1317900",
+                "variant": "HX8 DT",
+                "engine": "VENUE 1.0 Turbo",
+                "transmission": "DCT",
+                "fullDescription": "VENUE 1.0 Turbo DCT HX8 DT  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1464800",
+                "variant": "HX10",
+                "engine": "VENUE 1.0 Turbo",
+                "transmission": "DCT",
+                "fullDescription": "VENUE 1.0 Turbo DCT HX10  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1479700",
+                "variant": "HX10",
+                "engine": "VENUE 1.0 Turbo",
+                "transmission": "DCT",
+                "fullDescription": "VENUE 1.0 Turbo DCT HX10  Knight"
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1482800",
+                "variant": "HX10 DT",
+                "engine": "VENUE 1.0 Turbo",
+                "transmission": "DCT",
+                "fullDescription": "VENUE 1.0 Turbo DCT HX10 DT  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1497700",
+                "variant": "HX10 DT",
+                "engine": "VENUE 1.0 Turbo",
+                "transmission": "DCT",
+                "fullDescription": "VENUE 1.0 Turbo DCT HX10 DT  Knight"
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "994600",
+                "variant": "DSL HX2",
+                "engine": "VENUE 1.5 CRDi",
+                "transmission": "MT",
+                "fullDescription": "VENUE 1.5 CRDi MT DSL HX2  "
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "1093600",
+                "variant": "DSL HX5",
+                "engine": "VENUE 1.5 CRDi",
+                "transmission": "MT",
+                "fullDescription": "VENUE 1.5 CRDi MT DSL HX5  "
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "1112500",
+                "variant": "DSL HX5",
+                "engine": "VENUE 1.5 CRDi",
+                "transmission": "MT",
+                "fullDescription": "VENUE 1.5 CRDi MT DSL HX5  Knight"
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "1188100",
+                "variant": "DSL HX5",
+                "engine": "VENUE 1.5 CRDi",
+                "transmission": "AT",
+                "fullDescription": "VENUE 1.5 CRDi AT DSL HX5  "
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "1275800",
+                "variant": "DSL HX7",
+                "engine": "VENUE 1.5 CRDi",
+                "transmission": "MT",
+                "fullDescription": "VENUE 1.5 CRDi MT DSL HX7  "
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "1293800",
+                "variant": "DSL HX7 DT",
+                "engine": "VENUE 1.5 CRDi",
+                "transmission": "MT",
+                "fullDescription": "VENUE 1.5 CRDi MT DSL HX7 DT  "
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "1370600",
+                "variant": "DSL HX 8",
+                "engine": "VENUE 1.5 CRDi",
+                "transmission": "AT",
+                "fullDescription": "VENUE 1.5 CRDi AT DSL HX 8  "
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "1385500",
+                "variant": "DSL HX 8",
+                "engine": "VENUE 1.5 CRDi",
+                "transmission": "AT",
+                "fullDescription": "VENUE 1.5 CRDi AT DSL HX 8  Knight"
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "1388600",
+                "variant": "DSL HX 8 DT",
+                "engine": "VENUE 1.5 CRDi",
+                "transmission": "AT",
+                "fullDescription": "VENUE 1.5 CRDi AT DSL HX 8 DT  "
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "1403500",
+                "variant": "DSL HX 8 DT",
+                "engine": "VENUE 1.5 CRDi",
+                "transmission": "AT",
+                "fullDescription": "VENUE 1.5 CRDi AT DSL HX 8 DT  Knight"
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "1564700",
+                "variant": "DSL HX10",
+                "engine": "VENUE 1.5 CRDi",
+                "transmission": "AT",
+                "fullDescription": "VENUE 1.5 CRDi AT DSL HX10  "
+            },
+            {
+                "fuelType": "Diesel",
+                "price": "1582700",
+                "variant": "DSL HX10 DT",
+                "engine": "VENUE 1.5 CRDi",
+                "transmission": "AT",
+                "fullDescription": "VENUE 1.5 CRDi AT DSL HX10 DT  "
+            }
+        ]
+    },
+    {
+        "name": "venue-n-line",
+        "ebrochureName": "venue-n-line",
+        "modelType": "SUV",
+        "fuel_types": [
+            "Petrol"
+        ],
+        "price_data": [
+            {
+                "fuelType": "Petrol",
+                "price": "1066100",
+                "variant": " N6",
+                "engine": "VENUE N Line 1.0 Turbo",
+                "transmission": "MT",
+                "fullDescription": "VENUE N Line 1.0 Turbo MT  N6  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1084100",
+                "variant": "N6 DT",
+                "engine": "VENUE N Line 1.0 Turbo",
+                "transmission": "MT",
+                "fullDescription": "VENUE N Line 1.0 Turbo MT N6 DT  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1156100",
+                "variant": " N6",
+                "engine": "VENUE N Line 1.0 Turbo",
+                "transmission": "DCT",
+                "fullDescription": "VENUE N Line 1.0 Turbo DCT  N6  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1174100",
+                "variant": "N6 DT",
+                "engine": "VENUE N Line 1.0 Turbo",
+                "transmission": "DCT",
+                "fullDescription": "VENUE N Line 1.0 Turbo DCT N6 DT  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1548700",
+                "variant": "N10",
+                "engine": "VENUE N Line 1.0 Turbo",
+                "transmission": "DCT",
+                "fullDescription": "VENUE N Line 1.0 Turbo DCT N10  "
+            },
+            {
+                "fuelType": "Petrol",
+                "price": "1566700",
+                "variant": "N10 DT",
+                "engine": "VENUE N Line 1.0 Turbo",
+                "transmission": "DCT",
+                "fullDescription": "VENUE N Line 1.0 Turbo DCT N10 DT  "
+            }
+        ]
+    },
+    {
+        "name": "prime-hb",
+        "ebrochureName": "nios-prime-hb",
+        "modelType": "Taxi",
+        "fuel_types": [
+            "CNG"
+        ],
+        "price_data": [
+            {
+                "fuelType": "CNG",
+                "price": "640600",
+                "variant": "Prime HB",
+                "engine": "1.2",
+                "transmission": "MT",
+                "fullDescription": "1.2 MT Prime HB  "
+            },
+            {
+                "fuelType": "CNG",
+                "price": "695600",
+                "variant": "Prime SD",
+                "engine": "1.2",
+                "transmission": "MT",
+                "fullDescription": "1.2 MT Prime SD  "
+            }
+        ]
+    },
+    {
+        "name": "prime-sd",
+        "ebrochureName": "aura-prime-sd",
+        "modelType": "Taxi",
+        "fuel_types": [],
+        "price_data": []
+    }
+]

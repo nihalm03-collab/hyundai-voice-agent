@@ -1,0 +1,10 @@
+services:
+  voice-demo:
+    build: .
+    network_mode: host   # required for SIP/RTP - Linux hosts only
+    env_file:
+      - .env          # <- points to your .env file, loads everything in it
+    environment:
+    volumes:
+      - ./static/audio:/app/static/audio
+    restart: unless-stopped
